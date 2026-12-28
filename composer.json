@@ -1,0 +1,31 @@
+{
+    "name": "yohannmarchand/nativephp-backup-exclusion",
+    "description": "Leave a folder of the app's storage out of iCloud and computer backups, in NativePHP Mobile apps on iOS.",
+    "type": "nativephp-plugin",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "nativephp/mobile": "^4.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "YohannMarchand\\NativephpBackupExclusion\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "YohannMarchand\\NativephpBackupExclusion\\NativephpBackupExclusionServiceProvider"
+            ]
+        },
+        "nativephp": {
+            "manifest": "nativephp.json"
+        }
+    },
+    "keywords": [
+        "nativephp",
+        "nativephp-plugin",
+        "icloud",
+        "backup"
+    ]
+}

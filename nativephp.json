@@ -1,0 +1,31 @@
+{
+    "name": "yohannmarchand/nativephp-backup-exclusion",
+    "version": "1.0.0",
+    "description": "Leave a folder of the app's storage out of iCloud and computer backups, on iOS. Does nothing on Android.",
+    "namespace": "BackupExclusion",
+    "platforms": [
+        "ios"
+    ],
+    "bridge_functions": [
+        {
+            "name": "BackupExclusion.Exclude",
+            "ios": "BackupExclusionFunctions.Exclude",
+            "description": "Mark a folder or a file of the app's storage as excluded from backups"
+        }
+    ],
+    "android": {
+        "min_version": 26,
+        "dependencies": {
+            "implementation": []
+        }
+    },
+    "ios": {
+        "min_version": "17.0",
+        "dependencies": {
+            "swift_packages": [],
+            "pods": []
+        }
+    },
+    "service_provider": "YohannMarchand\\NativephpBackupExclusion\\NativephpBackupExclusionServiceProvider",
+    "license": "MIT"
+}
